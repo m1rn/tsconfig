@@ -1,0 +1,12 @@
+{
+  "extends": "../base/tsconfig",
+  "compilerOptions": {
+    "lib": ["esnext"],
+    "target": "esnext",
+    "moduleDetection": "force",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "noEmit": true
+  }
+}

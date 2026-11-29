@@ -1,6 +1,8 @@
 # @m1rn/tsconfig
 
-<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/137921275/258572450-d0a2270e-45ad-4ed4-aed0-b5c0a2eea988.svg" width="100" height="100" align="right" alt="TypeScript" />
+<a href="https://www.typescriptlang.org/" target="_blank">
+  <img src=".github/assets/typescript-logo.svg" width="100" height="100" align="right" alt="TypeScript" />
+</a>
 
 [![Version](https://img.shields.io/npm/v/@m1rn/tsconfig?color=1976d2&label=)](https://www.npmjs.com/package/@m1rn/tsconfig)
 [![License](https://img.shields.io/npm/l/@m1rn/tsconfig?color=1976d2&label=)](LICENSE.md)
@@ -18,7 +20,7 @@ A collection of TypeScript preset configurations that follow best practices, des
 
 ### TypeScript
 
-- Version >= 5.0.0
+- Version >= 7.0.0
 
 ## Installation
 
@@ -44,6 +46,10 @@ npm install @m1rn/tsconfig --save-dev
 
   Suitable for Node.js projects.
 
+- [`@m1rn/tsconfig/bundler`](./bundler/tsconfig.json)
+
+  Suitable for projects bundled by vite, webpack, tsup or similar.
+
 - [`@m1rn/tsconfig/react`](./react/tsconfig.json)
 
   Suitable for React projects.
@@ -68,7 +74,7 @@ Just `extend` the preset configurations you need in your `tsconfig.json` file:
 
 ```json
 {
-  "extends": ["@m1rn/tsconfig/node", "@m1rn/tsconfig/strict"]
+  "extends": ["@m1rn/tsconfig/bundler", "@m1rn/tsconfig/strict"]
 }
 ```
 

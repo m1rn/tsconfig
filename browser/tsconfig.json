@@ -1,5 +1,5 @@
 {
-  "extends": "../base/tsconfig",
+  "extends": "../bundler/tsconfig",
   "compilerOptions": {
     "lib": ["dom", "dom.iterable", "esnext"]
   }

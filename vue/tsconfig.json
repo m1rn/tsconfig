@@ -1,10 +1,6 @@
 {
-  "extends": [
-    "../node/tsconfig",
-    "../browser/tsconfig"
-  ],
+  "extends": "../browser/tsconfig",
   "compilerOptions": {
-    "noEmit": true,
     "jsx": "preserve",
     "jsxImportSource": "vue"
   }

@@ -3,9 +3,10 @@
   "compilerOptions": {
     "lib": ["esnext"],
     "target": "esnext",
-    "module": "esnext",
-    "moduleResolution": "bundler",
     "moduleDetection": "force",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
     "resolveJsonModule": true
   }
 }

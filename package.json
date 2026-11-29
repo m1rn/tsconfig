@@ -1,7 +1,7 @@
 {
   "name": "@m1rn/tsconfig",
   "description": "Typescript shareable configurations",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "author": "m1rn",
   "homepage": "https://github.com/m1rn/tsconfig",
@@ -17,6 +17,7 @@
     "strict",
     "browser",
     "node",
+    "bundler",
     "react",
     "vue"
   ],
@@ -25,12 +26,13 @@
     "./strict": "./strict/tsconfig.json",
     "./browser": "./browser/tsconfig.json",
     "./node": "./node/tsconfig.json",
+    "./bundler": "./bundler/tsconfig.json",
     "./react": "./react/tsconfig.json",
     "./vue": "./vue/tsconfig.json",
     "./package.json": "./package.json"
   },
   "peerDependencies": {
-    "typescript": ">=5.0.0"
+    "typescript": ">=7.0.0 <8.0.0"
   },
   "peerDependenciesMeta": {
     "typescript": {
