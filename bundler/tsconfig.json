@@ -4,7 +4,7 @@
     "lib": ["esnext"],
     "target": "esnext",
     "moduleDetection": "force",
-    "module": "esnext",
+    "module": "preserve",
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "noEmit": true
